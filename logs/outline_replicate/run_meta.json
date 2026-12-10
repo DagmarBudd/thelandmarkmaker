@@ -1,0 +1,67 @@
+{
+  "set_name": "expert_n30|outline_replicate",
+  "created": "2026-11-27T10:27:02",
+  "scheme": "68pt_internal_first_v1",
+  "n_per_side": 30,
+  "code_versions": {},
+  "steps": {
+    "R1_outline_auto_replicate": {
+      "time": "2026-11-27T10:26:56",
+      "code_version": "7598869d07f6",
+      "set": "expert_n30",
+      "source_ids": "/content/drive/MyDrive/thelandmarkmaker_project/output/expert_n30/06_export_r/gross_only/ALL/mean.tps",
+      "n_valves": 240,
+      "sam_model": "sam_l.pt",
+      "use_prior": true,
+      "use_efd": true,
+      "harmonics": 20,
+      "prompt_fracs": [
+        0.35,
+        0.5,
+        0.65
+      ],
+      "prompt_perp_px": [
+        -6.0,
+        6.0,
+        -6.0
+      ],
+      "original_prompt_fracs": [
+        0.3,
+        0.5,
+        0.7
+      ],
+      "original_prompt_perp_px": [
+        0,
+        0,
+        0
+      ],
+      "methods_used": {
+        "sam": 240
+      },
+      "env": {
+        "python": "3.13.16",
+        "numpy": "2.4.6",
+        "cv2": "4.14.0",
+        "scipy": "1.16.3",
+        "torch": "2.14.1+cu130",
+        "ultralytics": "8.4.61",
+        "device": "Tesla T4",
+        "sam_checkpoint": "sam_l.pt",
+        "sam_sha1": "74d8d7bdb3b56afe200180af34594a7ae6c9ee8f"
+      }
+    },
+    "R2_outline_check_replicate": {
+      "time": "2026-11-27T13:14:07",
+      "code_version": "7598869d07f6",
+      "blind": true,
+      "n_done": 240
+    },
+    "R3_prepare_R_input": {
+      "time": "2026-11-27T14:52:29",
+      "code_version": "da72b7c9e5c4",
+      "original": "/content/drive/MyDrive/thelandmarkmaker_project/output/expert_n30/06_export_r/gross_only/ALL/mean.tps",
+      "n_valves": 240,
+      "median_mean_dist_um": 0.021555278592979316
+    }
+  }
+}

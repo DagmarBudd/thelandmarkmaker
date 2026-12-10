@@ -1,0 +1,125 @@
+{
+  "set_name": "expert_n30",
+  "created": "2026-11-10T18:38:54",
+  "scheme": "68pt_internal_first_v1",
+  "n_per_side": 30,
+  "code_versions": {},
+  "source_dir": "/content/drive/MyDrive/pinnularia_ferrophila_project/crops/verified_expert",
+  "selection_type": [
+    "expert"
+  ],
+  "seed": [
+    ""
+  ],
+  "n_per_locality": {
+    "agnes_hno3_2024_12_27": 30,
+    "cihana_h2o2_2024_07_04": 30,
+    "cihanasl_h2o2_2021_07_14": 30,
+    "ciperka_h2o2_2025_04_28": 30,
+    "farskakyselka_h2o2_2021_10_28": 30,
+    "farskakyselka_hno3_2025_03_11": 30,
+    "kyseleckyhamr_hno3_2024_10_26": 30,
+    "radiovka_hno3_2024_12_27": 30
+  },
+  "n_deformed": 0,
+  "crop_model": [
+    "pinnularia_ferrophila_r5_v3"
+  ],
+  "selection_sha1": "d6f21ba26da7f7a33a42080de98f8f321c683091",
+  "input_manifest_sha1": "3792224db9cfddfbfbc03779bf64b9928fa67729",
+  "blind": {
+    "blind_codes_seed": 480050034,
+    "order_seeds": {
+      "02_outline": 615215954,
+      "03_internal_CW": 1489749847,
+      "03_internal_CCW": 2296127880,
+      "04_fixator": 2144924645
+    }
+  },
+  "steps": {
+    "01_outline_auto": {
+      "time": "2026-11-10T18:53:11",
+      "code_version": "053828d5b2d0",
+      "method": "auto",
+      "sam_model": "sam_l.pt",
+      "use_prior": true,
+      "use_efd": true,
+      "harmonics": 20,
+      "methods_used": {
+        "sam": 240
+      },
+      "env": {
+        "python": "3.13.16",
+        "numpy": "2.4.6",
+        "cv2": "4.14.0",
+        "scipy": "1.16.3",
+        "torch": "2.14.1+cu130",
+        "ultralytics": "8.4.61",
+        "device": "Tesla T4",
+        "sam_checkpoint": "sam_l.pt",
+        "sam_sha1": "74d8d7bdb3b56afe200180af34594a7ae6c9ee8f"
+      }
+    },
+    "02_outline": {
+      "time": "2026-11-10T20:18:55",
+      "code_version": "053828d5b2d0",
+      "accept_ok_unseen": false,
+      "blind": true,
+      "n_excluded": 0
+    },
+    "03_internal_cw": {
+      "time": "2026-11-10T21:45:44",
+      "code_version": "053828d5b2d0",
+      "n_done": 240,
+      "yolo_export": true,
+      "blind": true,
+      "session_dates": [
+        "2026-11-10"
+      ]
+    },
+    "03_internal_ccw": {
+      "time": "2026-11-11T15:24:37",
+      "code_version": "053828d5b2d0",
+      "n_done": 240,
+      "yolo_export": true,
+      "blind": true,
+      "session_dates": [
+        "2026-11-11"
+      ]
+    },
+    "04_fixator": {
+      "time": "2026-11-11T20:42:08",
+      "code_version": "1d14a75aaae8",
+      "zone_green": 6.0,
+      "zone_orange": 15.0,
+      "blind": true
+    },
+    "05_me": {
+      "time": "2026-11-11T21:42:01",
+      "code_version": "0d54126819ab",
+      "gross_px": 15.0,
+      "fine_min_px": 0.5,
+      "fix_min_px": 6.0,
+      "um_per_px": 0.0642,
+      "n_raw": 240,
+      "n_verified": 240
+    },
+    "06_export_gross_only": {
+      "time": "2026-11-12T11:54:47",
+      "code_version": "e3043491f342",
+      "n": 240,
+      "um_per_px": 0.0642,
+      "per_locality": {
+        "agnes_hno3_2024_12_27": 30,
+        "cihana_h2o2_2024_07_04": 30,
+        "cihanasl_h2o2_2021_07_14": 30,
+        "ciperka_h2o2_2025_04_28": 30,
+        "farskakyselka_h2o2_2021_10_28": 30,
+        "farskakyselka_hno3_2025_03_11": 30,
+        "kyseleckyhamr_hno3_2024_10_26": 30,
+        "radiovka_hno3_2024_12_27": 30
+      },
+      "layout": "ALL + one folder per locality"
+    }
+  }
+}
