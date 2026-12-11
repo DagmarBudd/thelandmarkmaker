@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+type: software
+title: "The Landmark Maker: outlines and landmarks of Pinnularia ferrophila valves"
+abstract: "Part 2 of the workflow of the Master's thesis Phenotypic Plasticity of the Diatom Pinnularia ferrophila in Iron-Rich Mineral Springs (Charles University, 2026): valve outlines with Segment Anything, semilandmarks and internal landmarks."
+authors:
+  - family-names: Budd
+    given-names: Dagmar Marguerite
+    orcid: "https://orcid.org/0009-0000-9775-3583"
+    affiliation: "Charles University, Faculty of Science"
+license: MIT
+repository-code: "https://github.com/DagmarBudd/thelandmarkmaker"
+keywords:
+  - Pinnularia ferrophila
+  - diatoms
+  - geometric morphometrics
+  - Segment Anything
+  - landmarks
+  - semilandmarks
+references:
+  - type: data
+    title: "Data for: Phenotypic Plasticity of the Diatom Pinnularia ferrophila in Iron-Rich Mineral Springs"
+    authors:
+      - family-names: Budd
+        given-names: Dagmar Marguerite
+        orcid: "https://orcid.org/0009-0000-9775-3583"
+    year: 2026
+    publisher:
+      name: Zenodo
+    doi: 10.5281/zenodo.25075548
+    license: CC-BY-4.0

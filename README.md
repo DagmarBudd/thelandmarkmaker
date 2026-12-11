@@ -8,7 +8,7 @@ Part 2 of the workflow of the Master's thesis **Phenotypic Plasticity of the Dia
 | 2 The Landmark Maker | **this repository** |
 | 3 analyses (R, Python, PAST) and the full documentation | [pinnularia-ferrophila-analyses](https://github.com/DagmarBudd/pinnularia-ferrophila-analyses) |
 
-Data (crops, landmark export, measurement error): Zenodo, DOI to be added. Logs of the final run: `logs/`.
+Data (crops, landmark export, measurement error): Zenodo, [10.5281/zenodo.25075548](https://doi.org/10.5281/zenodo.25075548). Logs of the final run: `logs/`.
 
 Landmarks for *Pinnularia ferrophila* valves: 68 points per valve (6 internal + 62 outline),
 two click replicates (CW and CCW) for the measurement error, export for R (geomorph) and tpsRelw.
